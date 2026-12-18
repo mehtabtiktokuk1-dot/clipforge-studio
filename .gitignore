@@ -1,0 +1,32 @@
+# ClipForge Studio / Stream Clipper exclusions
+# NEVER commit cookies, secrets, or generated outputs
+
+cookies.txt
+*.cookies
+*.cookies.txt
+cookies_*.txt
+data/cookies/
+data/jobs.db
+data/clipforge_store.json
+.env
+.env.local
+.env.*.local
+
+# Runtime & outputs
+work/
+output/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.tmp
+*.log
+
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
